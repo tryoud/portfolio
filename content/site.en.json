@@ -86,14 +86,6 @@
       "tags": ["Astro", "Cloudflare", "Doctolib"]
     },
     {
-      "title": "WIRO e.V.",
-      "scope": "Design · Build",
-      "description": "Alumni website for the association: clear structure, a modern look, and content that gets members where they need to go.",
-      "href": "https://www.wiro-alumni.de/",
-      "image": "/work/wiro.webp",
-      "tags": ["Wordpress", "php"]
-    },
-    {
       "title": "TUM Management Alumni e.V.",
       "scope": "Design · Build",
       "description": "Website for TUM's management alumni network: better orientation, decluttered content, and a contemporary look.",
@@ -129,6 +121,12 @@
       "href": "https://examdraft.com/",
       "status": "Beta",
       "tags": ["Astro", "Product", "Education", "TypeScript"]
+    },
+    {
+      "title": "WIRO e.V.",
+      "description": "Alumni website for the association: clear structure, a modern look, and content that gets members where they need to go.",
+      "href": "https://www.wiro-alumni.de/",
+      "tags": ["Wordpress", "php"]
     }
   ],
   "showcase": {
