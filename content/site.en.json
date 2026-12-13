@@ -78,6 +78,14 @@
   },
   "work": [
     {
+      "title": "ENT Practice Frankfurt",
+      "scope": "Relaunch · Design · Development",
+      "description": "Relaunch for two specialists: a section per doctor, online booking via Doctolib and Lighthouse performance up from 72 to 98.",
+      "href": "https://hno-praxis-baur-pfisterer.de/",
+      "image": "/work/hno-praxis.webp",
+      "tags": ["Astro", "Cloudflare", "Doctolib"]
+    },
+    {
       "title": "WIRO e.V.",
       "scope": "Design · Build",
       "description": "Alumni website for the association: clear structure, a modern look, and content that gets members where they need to go.",
@@ -123,10 +131,53 @@
       "tags": ["Astro", "Product", "Education", "TypeScript"]
     }
   ],
+  "showcase": {
+    "sectionLabel": "Before / after",
+    "heading": "Old site, new site.",
+    "lead": "Relaunch of an ENT practice in Frankfurt: a section per doctor, online booking via Doctolib and a site that loads fast on phones.",
+    "linkLabel": "View the new site",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "sliderLabel": "Before/after comparison: move the slider",
+    "hint": "Drag the slider to compare the old and new home page",
+    "beforeAlt": "Home page of the practice's previous website",
+    "afterAlt": "Home page of the practice's new website",
+    "stats": [
+      {
+        "label": "Lighthouse performance (mobile)",
+        "before": "72",
+        "after": "98"
+      },
+      {
+        "label": "Main content visible after",
+        "before": "7.1 s",
+        "after": "2.0 s"
+      },
+      {
+        "label": "Home page weight",
+        "before": "1.1 MB",
+        "after": "232 KB"
+      }
+    ],
+    "note": "Measured with Lighthouse 12, mobile profile, home page, November 2026.",
+    "href": "https://hno-praxis-baur-pfisterer.de/",
+    "before": "/work/hno-praxis/start-desktop-alt-1600.webp",
+    "after": "/work/hno-praxis/start-desktop-neu-1600.webp",
+    "beforeSrcset": "/work/hno-praxis/start-desktop-alt-800.webp 800w, /work/hno-praxis/start-desktop-alt-1600.webp 1600w",
+    "afterSrcset": "/work/hno-praxis/start-desktop-neu-800.webp 800w, /work/hno-praxis/start-desktop-neu-1600.webp 1600w"
+  },
   "testimonials": {
     "sectionLabel": "Client feedback",
     "heading": "What clients say.",
-    "items": []
+    "items": [
+      {
+        "quote": "Wir sind mehr als zufrieden mit der Erstellung unserer Praxis-Homepage! Besonders begeistert hat uns die freundliche Art, die unglaublich schnelle Antwortzeit und die sofortige Umsetzung all unserer Wünsche. Was wir besonders zu schätzen wissen, ist, dass Nikolas nicht einfach nur umgesetzt, sondern auch wirklich mitgedacht hat. Auf wichtige Details, rechtliche Vorgaben und sogar Fehler unsererseits wurden wir aufmerksam gemacht – und das immer auf eine sehr nette und freundliche Art. Der gesamte Kontakt war unkompliziert, herzlich und absolut zuverlässig. Dazu noch ein wirklich sehr faires Preis-Leistungs-Verhältnis!",
+        "name": "Dr. med. Lara Pfisterer",
+        "role": "Physician (quote in German)",
+        "company": "ENT Practice Frankfurt",
+        "companyHref": "https://hno-praxis-baur-pfisterer.de/"
+      }
+    ]
   },
   "process": {
     "sectionLabel": "How I work",

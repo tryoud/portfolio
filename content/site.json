@@ -78,6 +78,14 @@
   },
   "work": [
     {
+      "title": "HNO-Praxis Frankfurt",
+      "scope": "Relaunch · Design · Umsetzung",
+      "description": "Relaunch für zwei Fachärztinnen: eigener Bereich je Ärztin, Online-Termine über Doctolib und Lighthouse-Performance von 72 auf 98.",
+      "href": "https://hno-praxis-baur-pfisterer.de/",
+      "image": "/work/hno-praxis.webp",
+      "tags": ["Astro", "Cloudflare", "Doctolib"]
+    },
+    {
       "title": "WIRO e.V.",
       "scope": "Design · Umsetzung",
       "description": "Alumni-Website für den Verein: klare Struktur, moderner Auftritt und Inhalte, die Mitglieder schnell ans Ziel führen.",
@@ -123,10 +131,53 @@
       "tags": ["Astro", "Product", "Education", "TypeScript"]
     }
   ],
+  "showcase": {
+    "sectionLabel": "Vorher / Nachher",
+    "heading": "Aus alt wird neu.",
+    "lead": "Relaunch der HNO-Praxis Frankfurt: eigener Bereich je Ärztin, Online-Termine über Doctolib und eine Seite, die auf dem Smartphone schnell lädt.",
+    "linkLabel": "Neue Website ansehen",
+    "beforeLabel": "Vorher",
+    "afterLabel": "Nachher",
+    "sliderLabel": "Vorher-Nachher-Vergleich: Regler verschieben",
+    "hint": "Regler ziehen, um alte und neue Startseite zu vergleichen",
+    "beforeAlt": "Startseite der bisherigen Website der HNO-Praxis Frankfurt",
+    "afterAlt": "Startseite der neuen Website der HNO-Praxis Frankfurt",
+    "stats": [
+      {
+        "label": "Lighthouse-Performance (Smartphone)",
+        "before": "72",
+        "after": "98"
+      },
+      {
+        "label": "Hauptinhalt sichtbar nach",
+        "before": "7,1 s",
+        "after": "2,0 s"
+      },
+      {
+        "label": "Gewicht der Startseite",
+        "before": "1,1 MB",
+        "after": "232 KB"
+      }
+    ],
+    "note": "Gemessen mit Lighthouse 12, Smartphone-Profil, Startseite, November 2026.",
+    "href": "https://hno-praxis-baur-pfisterer.de/",
+    "before": "/work/hno-praxis/start-desktop-alt-1600.webp",
+    "after": "/work/hno-praxis/start-desktop-neu-1600.webp",
+    "beforeSrcset": "/work/hno-praxis/start-desktop-alt-800.webp 800w, /work/hno-praxis/start-desktop-alt-1600.webp 1600w",
+    "afterSrcset": "/work/hno-praxis/start-desktop-neu-800.webp 800w, /work/hno-praxis/start-desktop-neu-1600.webp 1600w"
+  },
   "testimonials": {
     "sectionLabel": "Kundenstimmen",
     "heading": "Was Kunden sagen.",
-    "items": []
+    "items": [
+      {
+        "quote": "Wir sind mehr als zufrieden mit der Erstellung unserer Praxis-Homepage! Besonders begeistert hat uns die freundliche Art, die unglaublich schnelle Antwortzeit und die sofortige Umsetzung all unserer Wünsche. Was wir besonders zu schätzen wissen, ist, dass Nikolas nicht einfach nur umgesetzt, sondern auch wirklich mitgedacht hat. Auf wichtige Details, rechtliche Vorgaben und sogar Fehler unsererseits wurden wir aufmerksam gemacht – und das immer auf eine sehr nette und freundliche Art. Der gesamte Kontakt war unkompliziert, herzlich und absolut zuverlässig. Dazu noch ein wirklich sehr faires Preis-Leistungs-Verhältnis!",
+        "name": "Dr. med. Lara Pfisterer",
+        "role": "Fachärztin",
+        "company": "HNO-Praxis Frankfurt",
+        "companyHref": "https://hno-praxis-baur-pfisterer.de/"
+      }
+    ]
   },
   "process": {
     "sectionLabel": "So arbeite ich",
