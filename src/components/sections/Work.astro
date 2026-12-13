@@ -84,7 +84,7 @@ const workCta = site.workCta ?? null;
 
     {workArchive.length ? (
       <div class="mt-8 md:mt-10">
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 md:gap-5">
           {workArchive.map((item, index) => {
             const tags = Array.isArray(item.tags) ? item.tags : [];
             const status = item.status ? String(item.status) : "";
